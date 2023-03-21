@@ -1,22 +1,7 @@
-Welcome to the docs wiki!
-# 开发平台
+# Dragon Payment India 接入文档
 
-
-**简介**:开发平台
-
-
-**HOST**:s10.z100.vip:16095
-
-
-**联系人**:donnie
-
-
-**Version**:1.0
-
-
-**接口路径**:/v2/api-docs?group=开发平台
-
-
+**Telegram**:xunger88
+**api路径**:https://dragon.upi/api
 [TOC]
 
 
