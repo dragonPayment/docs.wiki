@@ -1,12 +1,8 @@
 # Dragon Payment India 接入文档
 
 **Telegram**:xunger88
+
 **api路径**:https://dragon.upi/api
-[TOC]
-
-
-
-
 
 
 # 印度-接口文档
