@@ -652,6 +652,14 @@ key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://p
 }
 ```
 
+**响应示例**:
+
+收到回调，无论订单成功或失败，请立即返回字符串 success ,否则会认为请求失败，将会每间隔3s连续请求3次
+
+```javascript
+success
+```
+
 
 ## 代收回调
 
@@ -687,4 +695,13 @@ key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://p
 		"sign": "",
 		"status": ""
 }
+```
+
+
+**响应示例**:
+
+收到回调，无论订单成功或失败，请立即返回字符串 success ,否则会认为请求失败，将会每间隔3s连续请求3次
+
+```javascript
+success
 ```
