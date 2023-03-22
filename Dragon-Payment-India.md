@@ -41,13 +41,23 @@ key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://p
 **接口地址**:`/inr/balance/query`
 
 
-**请求方式**:`GET`
+**请求方式**:`POST`
 
 
-**请求数据类型**:`application/x-www-form-urlencoded`
+**请求数据类型**:`application/json`
 
 
-**请求参数**:
+**请求示例**:
+
+
+```javascript
+{
+  "appKey": "",
+  "nonce": "",
+  "sign": "",
+  "timestamp": ""
+}
+```
 
 
 | 参数名称 | 参数说明 | 请求类型    | 是否必须 | 数据类型 | schema |
@@ -188,14 +198,27 @@ key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://p
 
 ## 代付查询
 
-
 **接口地址**:`/inr/payment/query`
 
 
-**请求方式**:`GET`
+**请求方式**:`POST`
 
 
-**请求数据类型**:`application/x-www-form-urlencoded`
+**请求数据类型**:`application/json`
+
+
+**请求示例**:
+
+
+```javascript
+{
+  "appKey": "",
+  "nonce": "",
+  "orderId": "",
+  "sign": "",
+  "timestamp": ""
+}
+```
 
 
 **请求参数**:
@@ -352,15 +375,27 @@ key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://p
 
 ## 代收查询
 
-
 **接口地址**:`/inr/recharge/query`
 
 
-**请求方式**:`GET`
+**请求方式**:`POST`
 
 
-**请求数据类型**:`application/x-www-form-urlencoded`
+**请求数据类型**:`application/json`
 
+
+**请求示例**:
+
+
+```javascript
+{
+  "appKey": "",
+  "nonce": "",
+  "orderId": "",
+  "sign": "",
+  "timestamp": ""
+}
+```
 
 **请求参数**:
 
@@ -510,16 +545,24 @@ key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://p
 **接口地址**:`/inr/utr/query`
 
 
-**请求方式**:`GET`
+**请求方式**:`POST`
 
 
-**请求数据类型**:`application/x-www-form-urlencoded`
+**请求数据类型**:`application/json`
 
 
-**响应数据类型**:`*/*`
+**请求示例**:
 
 
-**接口描述**:
+```javascript
+{
+  "appKey": "",
+  "nonce": "",
+  "sign": "",
+  "timestamp": "",
+  "utr": ""
+}
+```
 
 
 **请求参数**:
