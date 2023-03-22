@@ -352,7 +352,6 @@ key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://p
 |code|响应状态码|integer(int32)|成功1，失败0|
 |data|响应对象|JSONObject|JSONObject|
 |&emsp;&emsp;commission|手续费|string||
-|&emsp;&emsp;orderAmount|订单金额-字符串传递,避免损失精度|string||
 |&emsp;&emsp;orderId|商户订单号|string||
 |&emsp;&emsp;rechargeUrl|付款地址|string||
 |msg|响应信息|string||
@@ -363,7 +362,6 @@ key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://p
 {
 	"code": 0,
 	"data": {
-		"commission": "",
 		"orderAmount": "",
 		"orderId": "",
 		"rechargeUrl": ""
