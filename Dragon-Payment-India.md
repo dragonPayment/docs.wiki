@@ -143,18 +143,17 @@ key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://p
 
 | 参数名称 | 参数说明 | 请求类型    | 是否必须 | 数据类型 | schema |
 | -------- | -------- | ----- | -------- | -------- | ------ |
-|vo|vo|body|true|JSONObject|JSONObject|
-|&emsp;&emsp;amount|代付金额||true|string||
-|&emsp;&emsp;appKey|appKey||true|string||
-|&emsp;&emsp;callbackUrl|回调地址||true|string||
-|&emsp;&emsp;cardNo|卡号||true|string||
-|&emsp;&emsp;ifsc|ifsc||true|string||
-|&emsp;&emsp;nonce|随机字符串,最长不超过16位，注:不得使用重复字符串||true|string||
-|&emsp;&emsp;orderId|商户订单号||true|string||
-|&emsp;&emsp;param|额外参数||true|string||
-|&emsp;&emsp;personName|收款人姓名||true|string||
-|&emsp;&emsp;sign|sign||true|string||
-|&emsp;&emsp;timestamp|时间戳(时区:上海时间,单位:毫秒)，每次提交3s内有效||true|string||
+|amount|代付金额||true|string||
+|appKey|appKey||true|string||
+|callbackUrl|回调地址||true|string||
+|cardNo|卡号||true|string||
+|ifsc|ifsc||true|string||
+|nonce|随机字符串,最长不超过16位，注:不得使用重复字符串||true|string||
+|orderId|商户订单号||true|string||
+|param|额外参数||true|string||
+|personName|收款人姓名||true|string||
+|sign|sign||true|string||
+|timestamp|时间戳(时区:上海时间,单位:毫秒)，每次提交3s内有效||true|string||
 
 
 **响应状态**:
@@ -320,16 +319,15 @@ key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://p
 
 | 参数名称 | 参数说明 | 请求类型    | 是否必须 | 数据类型 | schema |
 | -------- | -------- | ----- | -------- | -------- | ------ |
-|vo|vo|body|true|JSONObject|JSONObject|
-|&emsp;&emsp;appKey|appKey||true|string||
-|&emsp;&emsp;callbackUrl|回调地址||true|string||
-|&emsp;&emsp;nonce|随机字符串,最长不超过16位，注:不得使用重复字符串||true|string||
-|&emsp;&emsp;orderAmount|订单金额-字符串传递,避免损失精度||true|string||
-|&emsp;&emsp;orderId|商户订单号||true|string||
-|&emsp;&emsp;param|额外参数||true|string||
-|&emsp;&emsp;sign|sign||true|string||
-|&emsp;&emsp;skipUrl|跳转地址||true|string||
-|&emsp;&emsp;timestamp|时间戳(时区:上海时间,单位:毫秒)，每次提交3s内有效||true|string||
+|appKey|appKey||true|string||
+|callbackUrl|回调地址||true|string||
+|nonce|随机字符串,最长不超过16位，注:不得使用重复字符串||true|string||
+|orderAmount|订单金额-字符串传递,避免损失精度||true|string||
+|orderId|商户订单号||true|string||
+|param|额外参数||true|string||
+|sign|sign||true|string||
+|skipUrl|跳转地址||true|string||
+|timestamp|时间戳(时区:上海时间,单位:毫秒)，每次提交3s内有效||true|string||
 
 
 **响应状态**:
@@ -485,13 +483,12 @@ key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://p
 
 | 参数名称 | 参数说明 | 请求类型    | 是否必须 | 数据类型 | schema |
 | -------- | -------- | ----- | -------- | -------- | ------ |
-|vo|vo|body|true|JSONObject|JSONObject|
-|&emsp;&emsp;appKey|appKey||true|string||
-|&emsp;&emsp;nonce|随机字符串,最长不超过16位，注:不得使用重复字符串||true|string||
-|&emsp;&emsp;orderId|商户订单号||true|string||
-|&emsp;&emsp;sign|sign||true|string||
-|&emsp;&emsp;timestamp|时间戳(时区:上海时间,单位:毫秒)，每次提交3s内有效||true|string||
-|&emsp;&emsp;utr|utr||true|string||
+|appKey|appKey||true|string||
+|nonce|随机字符串,最长不超过16位，注:不得使用重复字符串||true|string||
+|orderId|商户订单号||true|string||
+|sign|sign||true|string||
+|timestamp|时间戳(时区:上海时间,单位:毫秒)，每次提交3s内有效||true|string||
+|utr|utr||true|string||
 
 
 **响应状态**:
