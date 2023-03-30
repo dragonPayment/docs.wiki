@@ -112,7 +112,7 @@ key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://p
   "amount": "",
   "appKey": "",
   "callbackUrl": "",
-  "cardNo": "",
+  "account": "",
   "ifsc": "",
   "nonce": "",
   "orderId": "",
@@ -132,7 +132,7 @@ key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://p
 |amount|出款金额||true|string||
 |appKey|appKey||true|string||
 |callbackUrl|回调地址||true|string||
-|cardNo|卡号||true|string||
+|account|卡号||true|string||
 |ifsc|ifsc||true|string||
 |nonce|随机字符串,最长不超过16位，注:不得使用重复字符串||true|string||
 |orderId|商户订单号||true|string||
