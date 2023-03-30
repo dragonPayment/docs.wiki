@@ -76,7 +76,6 @@ key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://p
 |data|响应对象|JSONObject|JSONObject|
 |&emsp;&emsp;balance|商户余额|string||
 |&emsp;&emsp;platDate|平台时间|string||
-|&emsp;&emsp;sign|sign|string||
 |msg|响应信息|string||
 
 
@@ -93,7 +92,7 @@ key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://p
 ```
 
 
-## 代付
+## 出款
 
 
 **接口地址**:`/inr/payment`
@@ -130,7 +129,7 @@ key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://p
 
 | 参数名称 | 参数说明 | 请求类型    | 是否必须 | 数据类型 | schema |
 | -------- | -------- | ----- | -------- | -------- | ------ |
-|amount|代付金额||true|string||
+|amount|出款金额||true|string||
 |appKey|appKey||true|string||
 |callbackUrl|回调地址||true|string||
 |cardNo|卡号||true|string||
@@ -152,7 +151,7 @@ key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://p
 | -------- | -------- | ----- |----- | 
 |code|响应状态码|integer(int32)|成功1，失败0|
 |data|响应对象|JSONObject|JSONObject|
-|&emsp;&emsp;amount|代付金额-字符串传递,避免损失精度|string||
+|&emsp;&emsp;amount|出款金额-字符串传递,避免损失精度|string||
 |&emsp;&emsp;commission|手续费|string||
 |&emsp;&emsp;orderId|商户订单号|string||
 |msg|响应信息|string||
@@ -172,7 +171,7 @@ key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://p
 ```
 
 
-## 代付查询
+## 出款查询
 
 **接口地址**:`/inr/payment/query`
 
@@ -216,13 +215,13 @@ key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://p
 | -------- | -------- | ----- |----- | 
 |code|响应状态码|integer(int32)|成功1，失败0|
 |data|响应对象|JSONObject|JSONObject|
-|&emsp;&emsp;amount|代付金额|string||
+|&emsp;&emsp;amount|出款金额|string||
 |&emsp;&emsp;commission|手续费|string||
 |&emsp;&emsp;msg|失败信息，成功返回success,失败返回失败原因|string||
 |&emsp;&emsp;orderId|商户订单号|string||
 |&emsp;&emsp;param|额外参数|string||
 |&emsp;&emsp;sign|sign|string||
-|&emsp;&emsp;status|代付状态（0:代付中,1:成功,2:失败）|string||
+|&emsp;&emsp;status|出款状态（0:出款中,1:成功,2:失败）|string||
 |msg|响应信息|string||
 
 
@@ -243,7 +242,7 @@ key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://p
 ```
 
 
-## 代收
+## 入款
 
 
 **接口地址**:`/inr/recharge`
@@ -316,7 +315,7 @@ key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://p
 ```
 
 
-## 代收查询
+## 入款查询
 
 **接口地址**:`/inr/recharge/query`
 
@@ -365,7 +364,7 @@ key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://p
 |&emsp;&emsp;orderId|商户订单号|string||
 |&emsp;&emsp;param|额外参数|string||
 |&emsp;&emsp;sign|sign|string||
-|&emsp;&emsp;status|代收状态（0:失败,1:成功）|string||
+|&emsp;&emsp;status|入款状态（0:失败,1:成功）|string||
 |msg|响应信息|string||
 
 
@@ -522,7 +521,7 @@ key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://p
 ```
 
 
-## 代付回调
+## 出款回调
 
 
 **请求方式**:`POST`
@@ -536,13 +535,13 @@ key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://p
 
 | 参数名称 | 参数说明 | 类型 | schema |
 | -------- | -------- | ----- |----- | 
-|&emsp;&emsp;amount|代付金额|string||
+|&emsp;&emsp;amount|出款金额|string||
 |&emsp;&emsp;commission|手续费|string||
 |&emsp;&emsp;msg|失败信息，成功返回success,失败返回失败原因|string||
 |&emsp;&emsp;orderId|商户订单号|string||
 |&emsp;&emsp;param|额外参数|string||
 |&emsp;&emsp;sign|sign|string||
-|&emsp;&emsp;status|代付状态（0:代付中,1:成功,2:失败）|string||
+|&emsp;&emsp;status|出款状态（0:出款中,1:成功,2:失败）|string||
 
 
 
@@ -568,7 +567,7 @@ success
 ```
 
 
-## 代收回调
+## 入款回调
 
 
 **请求方式**:`POST`
@@ -588,7 +587,7 @@ success
 |&emsp;&emsp;orderId|商户订单号|string||
 |&emsp;&emsp;param|额外参数|string||
 |&emsp;&emsp;sign|sign|string||
-|&emsp;&emsp;status|代收状态（0:失败,1:成功）|string||
+|&emsp;&emsp;status|入款状态（0:失败,1:成功）|string||
 
 
 **请求示例**:
