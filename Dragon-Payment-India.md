@@ -217,7 +217,7 @@ key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://p
 |data|响应对象|JSONObject|JSONObject|
 |&emsp;&emsp;amount|出款金额|string||
 |&emsp;&emsp;commission|手续费|string||
-|&emsp;&emsp;msg|失败信息，成功返回success,失败返回失败原因|string||
+|&emsp;&emsp;message|失败信息，成功返回success,失败返回失败原因|string||
 |&emsp;&emsp;orderId|商户订单号|string||
 |&emsp;&emsp;param|额外参数|string||
 |&emsp;&emsp;sign|sign|string||
@@ -232,7 +232,7 @@ key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://p
 	"data": {
 		"amount": "",
 		"commission": "",
-		"msg": "",
+		"message": "",
 		"orderId": "",
 		"param": "",
 		"status": ""
@@ -537,7 +537,7 @@ key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://p
 | -------- | -------- | ----- |----- | 
 |&emsp;&emsp;amount|出款金额|string||
 |&emsp;&emsp;commission|手续费|string||
-|&emsp;&emsp;msg|失败信息，成功返回success,失败返回失败原因|string||
+|&emsp;&emsp;message|失败信息，成功返回success,失败返回失败原因|string||
 |&emsp;&emsp;orderId|商户订单号|string||
 |&emsp;&emsp;param|额外参数|string||
 |&emsp;&emsp;sign|sign|string||
@@ -550,7 +550,7 @@ key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://p
 {
         "amount": "",
 		"commission": "",
-		"msg": "",
+		"message": "",
 		"orderId": "",
 		"param": "",
 		"sign": "",
