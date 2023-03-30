@@ -7,7 +7,7 @@
 
 1.您需要按升序对所有参数进行排序，并添加“&”符号作为分隔符( **去除值为空字段，为空字段不参与签名** )
 
- 输出如下：
+输出如下：
 ```
 key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://pay.asqwwqqwas.com/pay/index.html&timestamp=202105042345123&key6=12122112
 ```
@@ -66,16 +66,6 @@ key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://p
 |timestamp|时间戳(时区:上海时区,单位:毫秒)，每次提交3s内有效|query|true|string||
 
 
-**响应状态**:
-
-
-| 状态码 | 说明 | schema |
-| -------- | -------- | ----- | 
-|200|OK|JSONObject|
-|401|Unauthorized||
-|403|Forbidden||
-|404|Not Found||
-
 
 **响应参数**:
 
@@ -96,8 +86,7 @@ key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://p
 	"code": 1,
 	"data": {
 		"balance": "100",
-		"platDate": "",
-		"sign": ""
+		"platDate": ""
 	},
 	"msg": ""
 }
@@ -154,16 +143,6 @@ key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://p
 |timestamp|时间戳(时区:上海时间,单位:毫秒)，每次提交3s内有效||true|string||
 
 
-**响应状态**:
-
-
-| 状态码 | 说明 | schema |
-| -------- | -------- | ----- | 
-|200|OK|R«JSONObject»|
-|201|Created||
-|401|Unauthorized||
-|403|Forbidden||
-|404|Not Found||
 
 
 **响应参数**:
@@ -230,17 +209,6 @@ key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://p
 |orderId|商户订单号|query|true|string||
 
 
-**响应状态**:
-
-
-| 状态码 | 说明 | schema |
-| -------- | -------- | ----- | 
-|200|OK|R«JSONObject»|
-|401|Unauthorized||
-|403|Forbidden||
-|404|Not Found||
-
-
 **响应参数**:
 
 
@@ -268,7 +236,6 @@ key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://p
 		"msg": "",
 		"orderId": "",
 		"param": "",
-		"sign": "",
 		"status": ""
 	},
 	"msg": ""
@@ -286,12 +253,6 @@ key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://p
 
 
 **请求数据类型**:`application/json`
-
-
-**响应数据类型**:`*/*`
-
-
-**接口描述**:
 
 
 **请求示例**:
@@ -326,18 +287,6 @@ key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://p
 |sign|sign||true|string||
 |skipUrl|跳转地址||true|string||
 |timestamp|时间戳(时区:上海时间,单位:毫秒)，每次提交3s内有效||true|string||
-
-
-**响应状态**:
-
-
-| 状态码 | 说明 | schema |
-| -------- | -------- | ----- | 
-|200|OK|R«JSONObject»|
-|201|Created||
-|401|Unauthorized||
-|403|Forbidden||
-|404|Not Found||
 
 
 **响应参数**:
@@ -403,17 +352,6 @@ key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://p
 |orderId|商户订单号|query|true|string||
 
 
-**响应状态**:
-
-
-| 状态码 | 说明 | schema |
-| -------- | -------- | ----- | 
-|200|OK|R«CollectionCallVO»|
-|401|Unauthorized||
-|403|Forbidden||
-|404|Not Found||
-
-
 **响应参数**:
 
 
@@ -441,7 +379,6 @@ key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://p
 		"orderAmount": "",
 		"orderId": "",
 		"param": "",
-		"sign": "",
 		"status": ""
 	},
 	"msg": ""
@@ -489,29 +426,17 @@ key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://p
 |utr|utr||true|string||
 
 
-**响应状态**:
-
-
-| 状态码 | 说明 | schema |
-| -------- | -------- | ----- | 
-|200|OK|R«UtrOrderCallVO»|
-|201|Created||
-|401|Unauthorized||
-|403|Forbidden||
-|404|Not Found||
-
-
 **响应参数**:
 
 
 | 参数名称 | 参数说明 | 类型 | schema |
-| -------- | -------- | ----- |----- | 
+| -------- | ---- | ----- |----- | 
 |code|响应状态码|integer(int32)|成功1，失败0|
 |data|响应对象|JSONObject|JSONObject|
-|&emsp;&emsp;msg|补单描述|string||
+|&emsp;&emsp;remark|补单描述|string||
 |&emsp;&emsp;orderId|商户订单号|string||
-|&emsp;&emsp;sign||string||
-|&emsp;&emsp;status|补单状态：1补单成功，2补单失败|string||
+|&emsp;&emsp;amount|utr金额|string||
+|&emsp;&emsp;status|nrcy:未收到 used:已被上分 rcy:补单成功 stp:账户已停止收款 aumt:金额不匹配|string||
 |msg|响应信息|string||
 
 
@@ -520,9 +445,9 @@ key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://p
 {
 	"code": 0,
 	"data": {
-		"msg": "",
+		"remark": "",
 		"orderId": "",
-		"sign": "",
+		"amount": "",
 		"status": ""
 	},
 	"msg": ""
@@ -568,28 +493,17 @@ key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://p
 |utr|utr|query|true|string||
 
 
-**响应状态**:
-
-
-| 状态码 | 说明 | schema |
-| -------- | -------- | ----- | 
-|200|OK|R«JSONObject»|
-|401|Unauthorized||
-|403|Forbidden||
-|404|Not Found||
-
-
 **响应参数**:
 
 
 | 参数名称 | 参数说明 | 类型 | schema |
-| -------- | -------- | ----- |----- | 
+| -------- | ---- | ----- |----- | 
 |code|响应状态码|integer(int32)|成功1，失败0|
 |data|响应对象|JSONObject|JSONObject|
-|&emsp;&emsp;msg|utr描述|string||
-|&emsp;&emsp;orderId|当状态等于1时，且匹配单号为你方订单号时返回|string||
-|&emsp;&emsp;sign||string||
-|&emsp;&emsp;status|utr状态：0未收到，1已匹配，2可补单|string||
+|&emsp;&emsp;remark|补单描述|string||
+|&emsp;&emsp;orderId|商户订单号|string||
+|&emsp;&emsp;amount|utr金额|string||
+|&emsp;&emsp;status|nrcy:未收到 used:已被上分 rcy:可补单 stp:账户已停止收款|string||
 |msg|响应信息|string||
 
 
@@ -598,9 +512,9 @@ key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://p
 {
 	"code": 1,
 	"data": {
-		"msg": "",
+		"remark": "",
 		"orderId": "",
-		"sign": "",
+		"amount": "",
 		"status": ""
 	},
 	"msg": ""
@@ -635,7 +549,7 @@ key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://p
 **请求示例**:
 ```javascript
 {
-                "amount": "",
+        "amount": "",
 		"commission": "",
 		"msg": "",
 		"orderId": "",
