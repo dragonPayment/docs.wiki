@@ -511,7 +511,6 @@ key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://p
 |&emsp;&emsp;msg|补单描述|string||
 |&emsp;&emsp;orderId|商户订单号|string||
 |&emsp;&emsp;sign||string||
-|&emsp;&emsp;spayId|平台订单号|string||
 |&emsp;&emsp;status|补单状态：1补单成功，2补单失败|string||
 |msg|响应信息|string||
 
@@ -524,7 +523,6 @@ key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://p
 		"msg": "",
 		"orderId": "",
 		"sign": "",
-		"spayId": "",
 		"status": ""
 	},
 	"msg": ""
