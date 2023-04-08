@@ -2,6 +2,7 @@
 ![image](https://github.com/dragonPayment/docs/blob/main/Dragon%20%E6%94%B6%E9%93%B6%E5%8F%B0%2B%E4%B8%80%E7%B1%BB.png)
 
 **Telegram** : xunger88
+
 **特别说明** : 原生接入无需utr补单查单接口
 
 ## 验签说明
