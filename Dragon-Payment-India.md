@@ -1,5 +1,5 @@
 # API 文档
-![image](https://github.com/dragonPayment/docs/blob/main/Dragon%20%E6%94%B6%E9%93%B6%E5%8F%B0%2B%E4%B8%80%E7%B1%BB.png)
+![image](https://github.com/dragonPayment/docs/blob/main/Dragon.png)
 
 **Telegram** : xunger88
 
