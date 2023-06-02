@@ -11,14 +11,14 @@
 
 输出如下：
 ```
-key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://pay.asqwwqqwas.com/pay/index.html&timestamp=202105042345123&key6=12122112
+key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://pay.asqwwqqwas.com/pay/index.html&key6=12122112
 ```
 
 2.将secret拼接在字符串最后
 
 输出如下：
 ```
-key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://pay.asqwwqqwas.com/pay/index.html&timestamp=202105042345123&key6=12122112&secret=123123
+key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://pay.asqwwqqwas.com/pay/index.html&key6=12122112&secret=123123
 ```
 
 3.用md5方式16进制加密
@@ -54,8 +54,7 @@ key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://p
 {
   "appKey": "",
   "nonce": "",
-  "sign": "",
-  "timestamp": ""
+  "sign": ""
 }
 ```
 
@@ -65,7 +64,6 @@ key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://p
 |appKey|appKey|query|true|string||
 |nonce|随机字符串,最长不超过16位，注:不得使用重复字符串|query|true|string||
 |sign|sign|query|true|string||
-|timestamp|时间戳(时区:上海时区,单位:毫秒)，每次提交3s内有效|query|true|string||
 
 
 
@@ -120,8 +118,7 @@ key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://p
   "orderId": "",
   "param": "",
   "personName": "",
-  "sign": "",
-  "timestamp": ""
+  "sign": ""
 }
 ```
 
@@ -141,7 +138,6 @@ key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://p
 |param|额外参数||true|string||
 |personName|收款人姓名||true|string||
 |sign|sign||true|string||
-|timestamp|时间戳(时区:上海时间,单位:毫秒)，每次提交3s内有效||true|string||
 
 
 
@@ -206,7 +202,6 @@ key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://p
 |appKey|appKey|query|true|string||
 |nonce|随机字符串,最长不超过16位，注:不得使用重复字符串|query|true|string||
 |sign|sign|query|true|string||
-|timestamp|时间戳(时区:上海时间,单位:毫秒)，每次提交3s内有效|query|true|string||
 |orderId|商户订单号|query|true|string||
 
 
@@ -268,8 +263,7 @@ key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://p
   "orderId": "",
   "param": "",
   "sign": "",
-  "skipUrl": "",
-  "timestamp": ""
+  "skipUrl": ""
 }
 ```
 
@@ -336,8 +330,7 @@ key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://p
   "appKey": "",
   "nonce": "",
   "orderId": "",
-  "sign": "",
-  "timestamp": ""
+  "sign": ""
 }
 ```
 
@@ -349,7 +342,6 @@ key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://p
 |appKey|appKey|query|true|string||
 |nonce|随机字符串,最长不超过16位，注:不得使用重复字符串|query|true|string||
 |sign|sign|query|true|string||
-|timestamp|时间戳(时区:上海时间,单位:毫秒)，每次提交3s内有效|query|true|string||
 |orderId|商户订单号|query|true|string||
 
 
@@ -407,8 +399,7 @@ key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://p
   "appKey": "",
   "nonce": "",
   "orderId": "",
-  "sign": "",
-  "timestamp": "",
+  "sign": ""
   "utr": ""
 }
 ```
@@ -423,7 +414,6 @@ key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://p
 |nonce|随机字符串,最长不超过16位，注:不得使用重复字符串||true|string||
 |orderId|商户订单号||true|string||
 |sign|sign||true|string||
-|timestamp|时间戳(时区:上海时间,单位:毫秒)，每次提交3s内有效||true|string||
 |utr|utr||true|string||
 
 
@@ -476,7 +466,6 @@ key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://p
   "appKey": "",
   "nonce": "",
   "sign": "",
-  "timestamp": "",
   "utr": ""
 }
 ```
@@ -490,7 +479,6 @@ key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://p
 |appKey|appKey|query|true|string||
 |nonce|随机字符串,最长不超过16位，注:不得使用重复字符串|query|true|string||
 |sign|sign|query|true|string||
-|timestamp|时间戳(时区:上海时间,单位:毫秒)，每次提交3s内有效|query|true|string||
 |utr|utr|query|true|string||
 
 
