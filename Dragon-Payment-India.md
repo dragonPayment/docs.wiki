@@ -188,8 +188,7 @@ key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://p
   "appKey": "",
   "nonce": "",
   "orderId": "",
-  "sign": "",
-  "timestamp": ""
+  "sign": ""
 }
 ```
 
