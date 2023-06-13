@@ -351,9 +351,9 @@ key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://p
 | -------- | -------- | ----- |----- | 
 |code|响应状态码|integer(int32)|成功1，失败0|
 |data|响应对象|JSONObject|JSONObject|
-|&emsp;&emsp;amount|实收金额|string||
+|&emsp;&emsp;amount|实收金额-处理订单请使用实收金额，订单金额仅供对单使用|string||
 |&emsp;&emsp;commission|手续费|string||
-|&emsp;&emsp;orderAmount|订单金额|string||
+|&emsp;&emsp;orderAmount|订单金额-仅供对单使用|string||
 |&emsp;&emsp;orderId|商户订单号|string||
 |&emsp;&emsp;param|额外参数|string||
 |&emsp;&emsp;sign|sign|string||
@@ -570,9 +570,9 @@ success
 
 | 参数名称 | 参数说明 | 类型 | schema |
 | -------- | -------- | ----- |----- | 
-|&emsp;&emsp;amount|实收金额|string||
+|&emsp;&emsp;amount|实收金额-处理订单请使用实收金额，订单金额仅供对单使用|string||
 |&emsp;&emsp;commission|手续费|string||
-|&emsp;&emsp;orderAmount|订单金额|string||
+|&emsp;&emsp;orderAmount|订单金额-仅供对单使用|string||
 |&emsp;&emsp;orderId|商户订单号|string||
 |&emsp;&emsp;param|额外参数|string||
 |&emsp;&emsp;sign|sign|string||
