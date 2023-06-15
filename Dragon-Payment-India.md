@@ -1,7 +1,7 @@
 # API 文档
 ![image](https://github.com/dragonPayment/docs/blob/main/Dragon.png)
 
-**Telegram** : xunger88
+**Telegram** : xunger68
 
 **特别说明** : 纯原生接入无需utr补单查单接口
 
