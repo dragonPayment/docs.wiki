@@ -21,7 +21,7 @@ key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://p
 key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://pay.asqwwqqwas.com/pay/index.html&key6=12122112&secret=123123
 ```
 
-3.用md5方式16进制加密
+3.用md5方式加密
 
 输出如下：
 ```
