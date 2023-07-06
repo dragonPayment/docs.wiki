@@ -217,9 +217,9 @@ key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://p
 |&emsp;&emsp;orderId|商户订单号|string||
 |&emsp;&emsp;param|额外参数|string||
 |&emsp;&emsp;sign|sign|string||
+|&emsp;&emsp;utr|utr|string||
 |&emsp;&emsp;status|出款状态（0:出款中,1:成功,2:失败）|string||
 |msg|响应信息|string||
-|utr|出款utr|string||
 
 
 **响应示例**:
