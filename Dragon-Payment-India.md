@@ -219,6 +219,7 @@ key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://p
 |&emsp;&emsp;sign|sign|string||
 |&emsp;&emsp;status|出款状态（0:出款中,1:成功,2:失败）|string||
 |msg|响应信息|string||
+|utr|出款utr|string||
 
 
 **响应示例**:
@@ -231,7 +232,8 @@ key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://p
 		"message": "",
 		"orderId": "",
 		"param": "",
-		"status": ""
+		"status": "",
+	        "utr": ""
 	},
 	"msg": ""
 }
@@ -509,6 +511,72 @@ key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://p
 }
 ```
 
+## upi账户查询
+
+
+**接口地址**:`/inr/upi`
+
+
+**请求方式**:`POST`
+
+
+**请求数据类型**:`application/json`
+
+
+**请求示例**:
+
+
+```javascript
+{
+  "appKey": "",
+  "nonce": "",
+  "sign": "",
+  "upi": ""
+}
+```
+
+
+**请求参数**:
+
+
+| 参数名称 | 参数说明 | 请求类型    | 是否必须 | 数据类型 | schema |
+| -------- | -------- | ----- | -------- | -------- | ------ |
+|appKey|appKey|query|true|string||
+|nonce|随机字符串,最长不超过16位，注:不得使用重复字符串|query|true|string||
+|sign|sign|query|true|string||
+|upi|upi账户|query|true|string||
+
+
+**响应参数**:
+
+
+| 参数名称 | 参数说明 | 类型 | schema |
+| -------- | ---- | ----- |----- | 
+|code|响应状态码|integer(int32)|成功1，失败0|
+|data|响应对象|JSONObject|JSONObject|
+|&emsp;&emsp;remark|upi账户描述|string||
+|&emsp;&emsp;riskDate|风控时间，当UPI已风控时，具备该字段|string||
+|&emsp;&emsp;upiStatus|当归属我方UPI时，具备该字段 0使用中 1已风控|string||
+|&emsp;&emsp;belongStatus|是否我方UPI 0不是我方UPI，1是我方UPI|string||
+|&emsp;&emsp;upi|upi|string||
+|msg|响应信息|string||
+
+
+**响应示例**:
+```javascript
+{
+	"code": 1,
+	"data": {
+		"remark": "该UPI是我方收款账户!请提醒会员请勿保存付款!",
+		"riskDate": "2023-05-02 05:05:00",
+		"upiStatus": "0",
+		"belongStatus": "1",
+                "upi": "dragonPayment@upi"
+	},
+	"msg": ""
+}
+```
+
 
 ## 出款回调
 
@@ -530,6 +598,7 @@ key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://p
 |&emsp;&emsp;orderId|商户订单号|string||
 |&emsp;&emsp;param|额外参数|string||
 |&emsp;&emsp;sign|sign|string||
+|&emsp;&emsp;utr|出款utr|string||
 |&emsp;&emsp;status|出款状态（0:出款中,1:成功,2:失败）|string||
 
 
@@ -538,12 +607,13 @@ key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://p
 ```javascript
 {
         "amount": "",
-		"commission": "",
-		"message": "",
-		"orderId": "",
-		"param": "",
-		"sign": "",
-		"status": ""
+	"commission": "",
+	"message": "",
+	"orderId": "",
+	"param": "",
+	"sign": "",
+	"utr": "",
+	"status": ""
 }
 ```
 
