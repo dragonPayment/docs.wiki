@@ -135,7 +135,7 @@ key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://p
 |ifsc|ifsc||true|string||
 |nonce|随机字符串,最长不超过16位，注:不得使用重复字符串||true|string||
 |orderId|商户订单号||true|string||
-|param|额外参数||true|string||
+|param|额外参数||false|string||
 |personName|收款人姓名||true|string||
 |sign|sign||true|string||
 
@@ -279,7 +279,7 @@ key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://p
 |nonce|随机字符串,最长不超过16位，注:不得使用重复字符串||true|string||
 |orderAmount|订单金额-字符串传递,避免损失精度||true|string||
 |orderId|商户订单号||true|string||
-|param|额外参数||true|string||
+|param|额外参数||false|string||
 |sign|sign||true|string||
 |skipUrl|跳转地址||true|string||
 |timestamp|时间戳(时区:上海时间,单位:毫秒)，每次提交3s内有效||true|string||
