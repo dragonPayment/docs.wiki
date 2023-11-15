@@ -1,7 +1,7 @@
 # API 文档
 ![image](https://github.com/dragonPayment/docs/blob/main/Dragon.png)
 
-**Telegram** : DragonPaymentXun
+**Telegram** : [DRXun](https://t.me/DRXun)
 
 **特别说明** : 纯原生接入无需utr补单查单接口
 
