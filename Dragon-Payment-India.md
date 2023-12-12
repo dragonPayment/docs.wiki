@@ -266,6 +266,7 @@ key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://p
   "orderId": "",
   "param": "",
   "sign": "",
+  "payMode": "",
   "skipUrl": ""
 }
 ```
@@ -285,6 +286,7 @@ key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://p
 |sign|sign||true|string||
 |skipUrl|跳转地址||true|string||
 |timestamp|时间戳(时区:上海时间,单位:毫秒)，每次提交3s内有效||true|string||
+|payMode|支付模式(launch:全唤醒)，(copy:复制转账回填12码)，(qrAndLaunch:主扫码)||true|string||
 
 
 **响应参数**:
